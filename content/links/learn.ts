@@ -70,6 +70,11 @@ export const groups: LinkGroup[] = [
     title: "教学文档 / 自学站",
     items: [
       {
+        title: "安理大竞赛获奖项目查询（赛寻）",
+        url: "https://2011185725jk-ctrl.github.io/campus-competition-search/aust/",
+        description: "查本校挑战杯和国创赛的 26 条获奖记录，按页回看原始名单",
+      },
+      {
         title: "MDN Web Docs",
         url: "https://developer.mozilla.org/zh-CN/",
         description: "前端 / Web 标准最权威的中文文档",
